@@ -1,5 +1,8 @@
 # Pharma Assistant
 
+![Pharmacy assistant request workflow](docs/assistant-workflow.svg)
+
+
 Arabic, Moroccan Darija, French and mixed-language pharmacy-request prototype.
 It structures requests and searches attributed reference data. It provides **no
 medical advice, dosage recommendations, diagnosis, substitutions or live stock**.
